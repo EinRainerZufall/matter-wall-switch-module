@@ -1,0 +1,5 @@
+*.FCBak
+.DS_Store
+PCB/.history
+CLAUDE.md
+UEBERGABE_MATTER_SWITCH.md
