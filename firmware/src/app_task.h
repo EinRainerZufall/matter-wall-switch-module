@@ -6,9 +6,9 @@
 
 #pragma once
 
-#include <platform/CHIPDeviceLayer.h>
+#include "board/board.h"
 
-struct k_timer;
+#include <platform/CHIPDeviceLayer.h>
 
 class AppTask {
 public:
@@ -22,4 +22,6 @@ public:
 
 private:
 	CHIP_ERROR Init();
+
+	static void ButtonEventHandler(Nrf::ButtonState state, Nrf::ButtonMask hasChanged);
 };

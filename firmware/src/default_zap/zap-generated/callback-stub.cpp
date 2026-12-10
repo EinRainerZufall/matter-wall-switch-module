@@ -25,100 +25,139 @@
 using namespace chip;
 
 // Cluster Init Functions
-void emberAfClusterInitCallback(EndpointId endpoint, ClusterId clusterId)
-{
-	switch (clusterId) {
-	case app::Clusters::AccessControl::Id:
-		emberAfAccessControlClusterInitCallback(endpoint);
-		break;
-	case app::Clusters::AdministratorCommissioning::Id:
-		emberAfAdministratorCommissioningClusterInitCallback(endpoint);
-		break;
-	case app::Clusters::BasicInformation::Id:
-		emberAfBasicInformationClusterInitCallback(endpoint);
-		break;
-	case app::Clusters::Descriptor::Id:
-		emberAfDescriptorClusterInitCallback(endpoint);
-		break;
-	case app::Clusters::GeneralCommissioning::Id:
-		emberAfGeneralCommissioningClusterInitCallback(endpoint);
-		break;
-	case app::Clusters::GeneralDiagnostics::Id:
-		emberAfGeneralDiagnosticsClusterInitCallback(endpoint);
-		break;
-	case app::Clusters::GroupKeyManagement::Id:
-		emberAfGroupKeyManagementClusterInitCallback(endpoint);
-		break;
-	case app::Clusters::NetworkCommissioning::Id:
-		emberAfNetworkCommissioningClusterInitCallback(endpoint);
-		break;
-	case app::Clusters::OtaSoftwareUpdateProvider::Id:
-		emberAfOtaSoftwareUpdateProviderClusterInitCallback(endpoint);
-		break;
-	case app::Clusters::OtaSoftwareUpdateRequestor::Id:
-		emberAfOtaSoftwareUpdateRequestorClusterInitCallback(endpoint);
-		break;
-	case app::Clusters::OperationalCredentials::Id:
-		emberAfOperationalCredentialsClusterInitCallback(endpoint);
-		break;
-	default:
-		// Unrecognized cluster ID
-		break;
-	}
+void emberAfClusterInitCallback(EndpointId endpoint, ClusterId clusterId) {
+  switch (clusterId) {
+  case app::Clusters::AccessControl::Id:
+    emberAfAccessControlClusterInitCallback(endpoint);
+    break;
+  case app::Clusters::AdministratorCommissioning::Id:
+    emberAfAdministratorCommissioningClusterInitCallback(endpoint);
+    break;
+  case app::Clusters::BasicInformation::Id:
+    emberAfBasicInformationClusterInitCallback(endpoint);
+    break;
+  case app::Clusters::Descriptor::Id:
+    emberAfDescriptorClusterInitCallback(endpoint);
+    break;
+  case app::Clusters::GeneralCommissioning::Id:
+    emberAfGeneralCommissioningClusterInitCallback(endpoint);
+    break;
+  case app::Clusters::GeneralDiagnostics::Id:
+    emberAfGeneralDiagnosticsClusterInitCallback(endpoint);
+    break;
+  case app::Clusters::GroupKeyManagement::Id:
+    emberAfGroupKeyManagementClusterInitCallback(endpoint);
+    break;
+  case app::Clusters::IcdManagement::Id:
+    emberAfIcdManagementClusterInitCallback(endpoint);
+    break;
+  case app::Clusters::Identify::Id:
+    emberAfIdentifyClusterInitCallback(endpoint);
+    break;
+  case app::Clusters::ModeSelect::Id:
+    emberAfModeSelectClusterInitCallback(endpoint);
+    break;
+  case app::Clusters::NetworkCommissioning::Id:
+    emberAfNetworkCommissioningClusterInitCallback(endpoint);
+    break;
+  case app::Clusters::OtaSoftwareUpdateProvider::Id:
+    emberAfOtaSoftwareUpdateProviderClusterInitCallback(endpoint);
+    break;
+  case app::Clusters::OtaSoftwareUpdateRequestor::Id:
+    emberAfOtaSoftwareUpdateRequestorClusterInitCallback(endpoint);
+    break;
+  case app::Clusters::OperationalCredentials::Id:
+    emberAfOperationalCredentialsClusterInitCallback(endpoint);
+    break;
+  case app::Clusters::PowerSource::Id:
+    emberAfPowerSourceClusterInitCallback(endpoint);
+    break;
+  case app::Clusters::Switch::Id:
+    emberAfSwitchClusterInitCallback(endpoint);
+    break;
+  default:
+    // Unrecognized cluster ID
+    break;
+  }
 }
 
-void __attribute__((weak)) emberAfAccessControlClusterInitCallback(EndpointId endpoint)
-{
-	// To prevent warning
-	(void)endpoint;
+void __attribute__((weak))
+emberAfAccessControlClusterInitCallback(EndpointId endpoint) {
+  // To prevent warning
+  (void)endpoint;
 }
-void __attribute__((weak)) emberAfAdministratorCommissioningClusterInitCallback(EndpointId endpoint)
-{
-	// To prevent warning
-	(void)endpoint;
+void __attribute__((weak))
+emberAfAdministratorCommissioningClusterInitCallback(EndpointId endpoint) {
+  // To prevent warning
+  (void)endpoint;
 }
-void __attribute__((weak)) emberAfBasicInformationClusterInitCallback(EndpointId endpoint)
-{
-	// To prevent warning
-	(void)endpoint;
+void __attribute__((weak))
+emberAfBasicInformationClusterInitCallback(EndpointId endpoint) {
+  // To prevent warning
+  (void)endpoint;
 }
-void __attribute__((weak)) emberAfDescriptorClusterInitCallback(EndpointId endpoint)
-{
-	// To prevent warning
-	(void)endpoint;
+void __attribute__((weak))
+emberAfDescriptorClusterInitCallback(EndpointId endpoint) {
+  // To prevent warning
+  (void)endpoint;
 }
-void __attribute__((weak)) emberAfGeneralCommissioningClusterInitCallback(EndpointId endpoint)
-{
-	// To prevent warning
-	(void)endpoint;
+void __attribute__((weak))
+emberAfGeneralCommissioningClusterInitCallback(EndpointId endpoint) {
+  // To prevent warning
+  (void)endpoint;
 }
-void __attribute__((weak)) emberAfGeneralDiagnosticsClusterInitCallback(EndpointId endpoint)
-{
-	// To prevent warning
-	(void)endpoint;
+void __attribute__((weak))
+emberAfGeneralDiagnosticsClusterInitCallback(EndpointId endpoint) {
+  // To prevent warning
+  (void)endpoint;
 }
-void __attribute__((weak)) emberAfGroupKeyManagementClusterInitCallback(EndpointId endpoint)
-{
-	// To prevent warning
-	(void)endpoint;
+void __attribute__((weak))
+emberAfGroupKeyManagementClusterInitCallback(EndpointId endpoint) {
+  // To prevent warning
+  (void)endpoint;
 }
-void __attribute__((weak)) emberAfNetworkCommissioningClusterInitCallback(EndpointId endpoint)
-{
-	// To prevent warning
-	(void)endpoint;
+void __attribute__((weak))
+emberAfIcdManagementClusterInitCallback(EndpointId endpoint) {
+  // To prevent warning
+  (void)endpoint;
 }
-void __attribute__((weak)) emberAfOtaSoftwareUpdateProviderClusterInitCallback(EndpointId endpoint)
-{
-	// To prevent warning
-	(void)endpoint;
+void __attribute__((weak))
+emberAfIdentifyClusterInitCallback(EndpointId endpoint) {
+  // To prevent warning
+  (void)endpoint;
 }
-void __attribute__((weak)) emberAfOtaSoftwareUpdateRequestorClusterInitCallback(EndpointId endpoint)
-{
-	// To prevent warning
-	(void)endpoint;
+void __attribute__((weak))
+emberAfModeSelectClusterInitCallback(EndpointId endpoint) {
+  // To prevent warning
+  (void)endpoint;
 }
-void __attribute__((weak)) emberAfOperationalCredentialsClusterInitCallback(EndpointId endpoint)
-{
-	// To prevent warning
-	(void)endpoint;
+void __attribute__((weak))
+emberAfNetworkCommissioningClusterInitCallback(EndpointId endpoint) {
+  // To prevent warning
+  (void)endpoint;
+}
+void __attribute__((weak))
+emberAfOtaSoftwareUpdateProviderClusterInitCallback(EndpointId endpoint) {
+  // To prevent warning
+  (void)endpoint;
+}
+void __attribute__((weak))
+emberAfOtaSoftwareUpdateRequestorClusterInitCallback(EndpointId endpoint) {
+  // To prevent warning
+  (void)endpoint;
+}
+void __attribute__((weak))
+emberAfOperationalCredentialsClusterInitCallback(EndpointId endpoint) {
+  // To prevent warning
+  (void)endpoint;
+}
+void __attribute__((weak))
+emberAfPowerSourceClusterInitCallback(EndpointId endpoint) {
+  // To prevent warning
+  (void)endpoint;
+}
+void __attribute__((weak))
+emberAfSwitchClusterInitCallback(EndpointId endpoint) {
+  // To prevent warning
+  (void)endpoint;
 }

@@ -29,6 +29,16 @@ endif
 
 endif # OPENTHREAD
 
+config APP_LEDS_PAIRING_ONLY
+	bool "Use the LEDs only to signal the pairing mode"
+	depends on NCS_SAMPLE_MATTER_LEDS
+	help
+	  Low power LED behaviour for the release build. The status LED (LED1) blinks only while
+	  the device is in pairing mode (Bluetooth LE advertising: slow blink, commissioning in
+	  progress: fast blink) and is off otherwise, also when connected to the Thread network.
+	  The LEDs showing the button state are not used. Identify and the factory reset
+	  indication still use the LEDs.
+
 config CHIP_WIFI
 	default y if SHIELD_NRF7002EB2
 
