@@ -7038,7 +7038,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "1440ca78-68d7-4ffa-bbc6-7b7f7f907b8c")
 		(property "Reference" "Z1"
@@ -7462,8 +7462,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
-		(dnp yes)
+		(in_pos_files yes)
+		(dnp no)
 		(uuid "2a726f89-7160-464e-bd15-7d1295075973")
 		(property "Reference" "BT1"
 			(at 48.26 55.3084 0)
@@ -8280,7 +8280,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "46564560-a161-4558-83ff-0e62b40966fd")
 		(property "Reference" "D1"
 			(at 311.658 101.346 0)
@@ -8626,8 +8626,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
-		(dnp yes)
+		(in_pos_files yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5a665d8d-ada3-4d19-851d-255e22601aeb")
 		(property "Reference" "J1"
@@ -8743,6 +8743,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "LCSC" "C240853"
+			(at 264.16 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -9469,6 +9480,17 @@
 			)
 		)
 		(property "LCSC" "C146367"
+			(at 77.47 49.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "90"
 			(at 77.47 49.53 90)
 			(hide yes)
 			(show_name no)
@@ -10994,8 +11016,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
-		(dnp yes)
+		(in_pos_files yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "99bffe5c-b674-4bb2-81df-f37f257c233e")
 		(property "Reference" "J2"
@@ -11111,6 +11133,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "LCSC" "C240853"
+			(at 280.67 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -11599,7 +11632,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "a50ca89c-b550-4224-baa1-edadc0411428")
 		(property "Reference" "Z3"
@@ -12220,7 +12253,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files no)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "bfdee438-28df-4dea-a815-c3f4fc3ee9a2")
 		(property "Reference" "AE1"
@@ -13523,8 +13556,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
-		(dnp yes)
+		(in_pos_files yes)
+		(dnp no)
 		(uuid "ec10093c-5685-4aef-8acf-26c102e295ec")
 		(property "Reference" "SW1"
 			(at 297.18 98.806 0)
@@ -13569,6 +13602,17 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 297.18 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C139797"
 			(at 297.18 96.52 0)
 			(hide yes)
 			(show_name no)

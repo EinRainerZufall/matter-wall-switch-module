@@ -117,7 +117,6 @@
 			(dielectric_constraints yes)
 		)
 		(pad_to_mask_clearance 0)
-		(solder_mask_min_width 0.13)
 		(allow_soldermask_bridges_in_footprints no)
 		(tenting
 			(front yes)
@@ -292,7 +291,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd exclude_from_pos_files dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 12.83 5.08)
@@ -793,7 +792,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd exclude_from_pos_files dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -3 2.15)
@@ -997,7 +996,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd exclude_from_pos_files dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.1 1.6)
@@ -1373,7 +1372,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.485 0.735)
@@ -1636,7 +1635,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd exclude_from_pos_files dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -3 2.15)
