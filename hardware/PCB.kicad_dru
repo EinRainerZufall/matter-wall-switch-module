@@ -1,0 +1,61 @@
+(version 1)
+# Zusatzregeln für JLCPCB, 4 Lagen, 1 oz außen / 0,5 oz innen
+# Quelle: https://jlcpcb.com/capabilities/pcb-capabilities (Stand 12.2026)
+# Die harten Mindestwerte stehen in Board Setup > Constraints.
+# Diese Regeln decken ab, was dort nicht einstellbar ist.
+
+# --- Vias ohne Aufpreis ------------------------------------------------
+# Bohrung 0,1/0,15 mm kostet immer extra.
+(rule "JLC Via-Bohrung >= 0,2 mm (sonst Aufpreis)"
+	(severity warning)
+	(condition "A.Type == 'Via'")
+	(constraint hole_size (min 0.2mm)))
+
+# Bohrung 0,2/0,25 mm kostet extra, wenn der Via-Durchmesser unter 0,45 mm liegt.
+(rule "JLC Via < 0,45 mm Durchmesser braucht Bohrung >= 0,3 mm (sonst Aufpreis)"
+	(severity warning)
+	(condition "A.Type == 'Via' && A.Diameter < 0.45mm")
+	(constraint hole_size (min 0.3mm)))
+
+# Via-Durchmesser mindestens 0,1 mm größer als die Bohrung, 0,15 mm bevorzugt.
+(rule "JLC Via-Restring"
+	(condition "A.Type == 'Via'")
+	(constraint annular_width (min 0.05mm)))
+
+# --- Durchkontaktierte Pads (THT) --------------------------------------
+# Nur Bauteilbohrungen ab 0,5 mm. Kleinere durchkontaktierte Pads (z. B. die
+# Vias im Thermal Pad von U1 oder der Speisepunkt der Antenne) gelten als Vias.
+(rule "JLC THT-Restring (Mehrlagen, 1 oz)"
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Hole_Size_X >= 0.5mm")
+	(constraint annular_width (min 0.15mm)))
+
+(rule "JLC THT-Bohrung zu Kupfer"
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Hole_Size_X >= 0.5mm")
+	(constraint hole_clearance (min 0.3mm)))
+
+(rule "JLC THT-Bohrung zu Bohrung"
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Hole_Size_X >= 0.5mm && B.Type == 'Pad' && B.Pad_Type == 'Through-hole' && B.Hole_Size_X >= 0.5mm")
+	(constraint hole_to_hole (min 0.45mm)))
+
+# --- Nicht durchkontaktierte Bohrungen ----------------------------------
+(rule "JLC NPTH mindestens 0,5 mm"
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical'")
+	(constraint hole_size (min 0.5mm)))
+
+# --- SMD-Pads ----------------------------------------------------------
+(rule "JLC SMD-Pad zu SMD-Pad (verschiedene Netze)"
+	(severity warning)
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Net != B.Net")
+	(constraint clearance (min 0.15mm)))
+
+# --- Silkscreen --------------------------------------------------------
+# Nur zu Pads sind 0,15 mm nötig. Über Leiterbahnen und Flächen unter dem
+# Lötstopplack darf Silkscreen liegen.
+(rule "JLC Silkscreen zu Pad"
+	(layer outer)
+	(condition "A.Type == 'Pad' || B.Type == 'Pad'")
+	(constraint silk_clearance (min 0.15mm)))
+
+# --- Keine Blind-, Buried- oder Microvias im Standardprozess ------------
+(rule "JLC Standardprozess: nur durchgehende Vias"
+	(constraint disallow buried_via micro_via))
